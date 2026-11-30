@@ -7,7 +7,6 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-80KKS4HN63');
 </script>
 <meta charset="UTF-8"/>
@@ -32,8 +31,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--fg);overflo
 ::-webkit-scrollbar{width:4px;}
 ::-webkit-scrollbar-track{background:var(--bg);}
 ::-webkit-scrollbar-thumb{background:var(--border2);border-radius:2px;}
-
-/* â”€â”€ NAV â”€â”€ */
+/* ── NAV ── */
 nav{
   position:fixed;top:0;left:0;right:0;z-index:300;height:60px;
   display:flex;align-items:center;justify-content:space-between;padding:0 64px;
@@ -47,8 +45,7 @@ nav{
 .nav-links a:hover{color:var(--fg);}
 .nav-btn{padding:8px 20px;border-radius:6px;background:var(--fg);color:var(--bg);font-size:.71rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;transition:opacity .2s;}
 .nav-btn:hover{opacity:.82;}
-
-/* â”€â”€ HERO â”€â”€ */
+/* ── HERO ── */
 #hero{
   min-height:100vh;padding-top:60px;
   display:grid;grid-template-columns:1fr 320px;
@@ -63,7 +60,6 @@ nav{
   background-size:72px 72px;
 }
 .hero-left{position:relative;z-index:2;}
-
 .status-badge{
   display:inline-flex;align-items:center;gap:9px;
   padding:6px 18px;border:1px solid var(--border2);border-radius:100px;
@@ -73,7 +69,6 @@ nav{
 .s-dot{width:6px;height:6px;border-radius:50%;background:#4ade80;flex-shrink:0;
   box-shadow:0 0 6px #4ade80;animation:blink 2s ease infinite;}
 @keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
-
 .h-name{
   font-family:'DM Serif Display',serif;
   font-size:clamp(2.2rem,4vw,3.8rem);font-weight:400;line-height:1.05;
@@ -81,7 +76,6 @@ nav{
   animation:fadeUp .7s .07s ease both;
 }
 .h-name em{font-style:italic;color:var(--accent);display:block;}
-
 .h-sub{
   margin-top:20px;font-size:.9rem;color:var(--muted);line-height:1.85;max-width:420px;
   animation:fadeUp .7s .14s ease both;
@@ -89,18 +83,15 @@ nav{
 .h-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;animation:fadeUp .7s .19s ease both;}
 .pill{padding:5px 13px;border:1px solid var(--border);border-radius:100px;font-size:.68rem;color:var(--muted);letter-spacing:.05em;text-decoration:none;cursor:pointer;display:inline-block;transition:border-color .2s,color .2s;}
 .pill:hover{border-color:var(--accent);color:var(--fg);}
-
 .h-actions{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap;animation:fadeUp .7s .24s ease both;}
 .btn{padding:12px 26px;border-radius:7px;font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border:none;cursor:pointer;transition:all .22s;display:inline-flex;align-items:center;gap:8px;}
 .btn-w{background:var(--fg);color:var(--bg);}
 .btn-w:hover{opacity:.85;transform:translateY(-2px);box-shadow:0 10px 28px rgba(0,0,0,.5);}
 .btn-g{background:transparent;color:var(--accent);border:1px solid var(--border2);}
 .btn-g:hover{border-color:var(--accent);color:var(--fg);transform:translateY(-2px);}
-
-/* â”€â”€ PHOTO â”€â”€ */
+/* ── PHOTO ── */
 .hero-right{position:relative;z-index:2;animation:fadeLeft .85s .1s ease both;}
 @keyframes fadeLeft{from{opacity:0;transform:translateX(36px)}to{opacity:1;transform:none}}
-
 .photo-scene{position:relative;width:280px;height:280px;max-width:100%;margin:0 auto;}
 .photo-scene::before,.photo-scene::after{
   content:'';position:absolute;width:36px;height:36px;
@@ -108,7 +99,6 @@ nav{
 }
 .photo-scene::before{top:-7px;left:-7px;border-width:1px 0 0 1px;}
 .photo-scene::after{bottom:-7px;right:-7px;border-width:0 1px 1px 0;}
-
 .photo-box{
   width:100%;height:100%;border-radius:50%;
   background:var(--card);border:1px solid var(--border);
@@ -120,8 +110,6 @@ nav{
   background:linear-gradient(to top,rgba(17,17,19,.35) 0%,transparent 45%);
   pointer-events:none;z-index:2;
 }
-
-/* â”€â”€â”€ PHOTO PLACEHOLDER â”€â”€â”€ */
 .ph-wrap{
   display:flex;flex-direction:column;align-items:center;gap:16px;
   color:var(--border2);
@@ -133,27 +121,6 @@ nav{
 }
 .ph-icon svg{width:32px;height:32px;stroke:var(--border2);}
 .ph-text{font-size:.75rem;color:var(--muted);letter-spacing:.06em;text-align:center;line-height:1.8;}
-
-/*
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-  PHOTO LAGANE KA TARIKA Notepad mein karo
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-  1. imgbb.com par jao (free, fast)
-  2. Upload Photo â†’ "Direct Link" copy karo
-  3. Is file mein Ctrl+F se dhundo:
-       <div class="ph-wrap">
-  4. Us poore <div class="ph-wrap">...</div>
-     ko DELETE karo
-  5. Us jagah yeh paste karo:
-       <img src="TUMHARA_LINK_YAHAN"
-            alt="M. Huzair Alam"
-            style="width:100%;height:100%;
-                   object-fit:cover;display:block;
-                   position:absolute;inset:0;z-index:1;"/>
-  6. Save â†’ GitHub par upload
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-*/
-
 .photo-badge{
   position:relative;margin:18px auto 0;width:fit-content;z-index:5;
   background:transparent;
@@ -164,8 +131,7 @@ nav{
   box-shadow:0 0 7px #4ade80;animation:blink 2s infinite;}
 .badge-name{font-size:.73rem;color:var(--fg);font-weight:500;}
 .badge-sub{font-size:.63rem;color:var(--muted);margin-top:2px;}
-
-/* â”€â”€ SECTION COMMONS â”€â”€ */
+/* ── SECTION COMMONS ── */
 .wrap{max-width:1120px;margin:0 auto;padding:0 64px;}
 section{padding:108px 0;}
 .sec-dark{background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
@@ -173,8 +139,7 @@ section{padding:108px 0;}
 .sh{font-family:'DM Serif Display',serif;font-size:clamp(2.1rem,3.8vw,3.1rem);font-weight:400;color:var(--fg);line-height:1.1;margin-bottom:11px;}
 .sh em{font-style:italic;color:var(--accent);}
 .rule{width:34px;height:1px;background:var(--border2);margin-bottom:52px;}
-
-/* â”€â”€ ABOUT â”€â”€ */
+/* ── ABOUT ── */
 .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:start;}
 .ab-text p{color:#999;line-height:2;font-size:.93rem;margin-bottom:15px;}
 .ab-text p strong{color:var(--fg);font-weight:500;}
@@ -190,8 +155,7 @@ section{padding:108px 0;}
 .stat:hover{border-color:var(--border2);transform:translateY(-3px);}
 .stat-n{font-family:'DM Serif Display',serif;font-size:2.4rem;color:var(--fg);line-height:1;margin-bottom:5px;}
 .stat-l{font-size:.7rem;color:var(--muted);letter-spacing:.04em;}
-
-/* â”€â”€ SKILLS â”€â”€ */
+/* ── SKILLS ── */
 .skills-list{display:flex;flex-direction:column;gap:3px;}
 .sk-item{
   border:1px solid var(--border);border-radius:var(--r);
@@ -204,8 +168,6 @@ section{padding:108px 0;}
   transition:background .18s;
 }
 .sk-head:hover{background:rgba(255,255,255,.022);}
-
-/* LOGO BOX */
 .sk-logo{
   width:32px;height:32px;border-radius:7px;
   background:#fff;border:1px solid var(--border);
@@ -213,18 +175,15 @@ section{padding:108px 0;}
   flex-shrink:0;overflow:hidden;padding:5px;
 }
 .sk-logo img{width:100%;height:100%;object-fit:contain;display:block;max-width:22px;max-height:22px;}
-
 .sk-label{flex:1;font-size:.88rem;font-weight:500;color:var(--fg);}
 .sk-chevron{width:17px;height:17px;color:var(--muted);transition:transform .3s;flex-shrink:0;}
 .sk-item.open .sk-chevron{transform:rotate(180deg);}
-
 .sk-body{max-height:0;overflow:hidden;transition:max-height .38s cubic-bezier(.4,0,.2,1),padding .28s;padding:0 22px;}
 .sk-item.open .sk-body{max-height:260px;padding:0 22px 20px;}
 .sk-bar-bg{height:2px;background:var(--border);border-radius:1px;margin-bottom:14px;}
 .sk-bar-fill{height:2px;background:var(--accent);border-radius:1px;width:0;transition:width 1s ease;}
 .sk-desc{font-size:.82rem;color:var(--muted);line-height:1.85;}
-
-/* â”€â”€ SERVICES â”€â”€ */
+/* ── SERVICES ── */
 .sv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
 .sv{
   background:var(--card);border:1px solid var(--border);border-radius:var(--r);
@@ -240,8 +199,7 @@ section{padding:108px 0;}
 .sv-icon img{width:100%;height:100%;object-fit:contain;display:block;max-width:22px;max-height:22px;}
 .sv-title{font-size:.92rem;font-weight:600;color:var(--fg);margin-bottom:10px;}
 .sv-desc{font-size:.8rem;color:var(--muted);line-height:1.8;}
-
-/* â”€â”€ CONTACT â”€â”€ */
+/* ── CONTACT ── */
 .ct-card{
   max-width:660px;margin:0 auto;
   background:var(--card);border:1px solid var(--border);
@@ -258,20 +216,14 @@ section{padding:108px 0;}
 }
 .ct-link:hover{border-color:var(--accent);color:var(--fg);}
 .ct-icon{width:16px;height:16px;object-fit:contain;display:block;}
-
-/* â”€â”€ FOOTER â”€â”€ */
 footer{
   border-top:1px solid var(--border);padding:24px 64px;
   display:flex;align-items:center;justify-content:space-between;
   font-size:.7rem;color:var(--muted);letter-spacing:.04em;
 }
-
-/* â”€â”€ ANIMATIONS â”€â”€ */
 @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
 .reveal{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .7s ease;}
 .reveal.in{opacity:1;transform:none;}
-
-/* â”€â”€ RESPONSIVE â”€â”€ */
 @media(max-width:1024px){
   #hero{grid-template-columns:1fr;padding:110px 40px 60px;text-align:center;}
   .hero-right{margin:0 auto;max-width:340px;}
@@ -293,8 +245,6 @@ footer{
 </style>
 </head>
 <body>
-
-<!-- NAV -->
 <nav>
 <a href="#hero" class="logo" style="text-decoration: none;">M. Huzair <em>Alam</em></a>
   <div class="nav-links">
@@ -305,24 +255,18 @@ footer{
   </div>
   <a href="mailto:mhuzairalam@gmail.com" class="nav-btn">Hire Me</a>
 </nav>
-
-<!-- HERO -->
 <section id="hero">
-
   <div class="hero-left">
     <div class="status-badge">
       
       Available Worldwide
     </div>
-
     <h1 class="h-name">
       M. Huzair<em>Alam</em>
     </h1>
-
     <p class="h-sub">
       Digital Marketing Expert helping brands grow online through strategy, creative design, and performance-driven campaigns.
     </p>
-
     <div class="h-pills">
       <a href="#skills" class="pill" onclick="setTimeout(()=>{document.querySelectorAll('.sk-item')[0].querySelector('.sk-head').click()},400);">Digital Marketing</a>
       <a href="#skills" class="pill" onclick="setTimeout(()=>{document.querySelectorAll('.sk-item')[1].querySelector('.sk-head').click()},400);">Graphic Design</a>
@@ -330,7 +274,6 @@ footer{
       <a href="#skills" class="pill" onclick="setTimeout(()=>{document.querySelectorAll('.sk-item')[3].querySelector('.sk-head').click()},400);">Google Ads</a>
       <a href="#skills" class="pill" onclick="setTimeout(()=>{document.querySelectorAll('.sk-item')[4].querySelector('.sk-head').click()},400);">SEO</a>
     </div>
-
     <div class="h-actions">
       <a href="mailto:mhuzairalam@gmail.com" class="btn btn-w">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
@@ -340,46 +283,9 @@ footer{
       <a href="https://drive.google.com/file/d/1SU42moad33Us9XecvvxIchPwmAEee7qj/view" class="btn btn-g" target="_blank">View Resume</a>
     </div>
   </div>
-
   <div class="hero-right">
     <div class="photo-scene">
       <div class="photo-box">
-
-        <!--
-        â•”â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•—
-        â•‘        PHOTO LAGANE KA TARIKA                â•‘
-        â• â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•£
-        â•‘  1. imgbb.com kholo (bilkul free)            â•‘
-        â•‘  2. Apni photo upload karo                   â•‘
-        â•‘  3. "Direct Link" (.jpg wala) copy karo      â•‘
-        â•‘  4. Notepad mein is file ko kholo            â•‘
-        â•‘  5. Ctrl+F â†’ search karo: ph-wrap            â•‘
-        â•‘  6. Poora <div class="ph-wrap">...</div>     â•‘
-        â•‘     delete karo                              â•‘
-        â•‘  7. Us jagah paste karo:                     â•‘
-        â•‘                                              â•‘
-        â•‘  <img src="YAHAN_IMGBB_LINK"                 â•‘
-        â•‘       alt="M. Huzair Alam"                      â•‘
-        â•‘       style="width:100%;height:100%;         â•‘
-        â•‘       object-fit:cover;display:block;        â•‘
-        â•‘       position:absolute;inset:0;z-index:1;"/>â•‘
-        â•‘                                              â•‘
-        â•‘  8. Save â†’ GitHub upload                     â•‘
-        â•šâ•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-        -->
-
-        <!--
-        â•”â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•—
-        â•‘        PHOTO LAGANE KA TARIKA                â•‘
-        â• â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•£
-        â•‘  1. imgbb.com kholo (free)                   â•‘
-        â•‘  2. Photo upload karo                        â•‘
-        â•‘  3. "Direct Link" copy karo                  â•‘
-        â•‘  4. Neeche PHOTO_LINK_YAHAN ki jagah         â•‘
-        â•‘     apna link paste karo                     â•‘
-        â•‘  5. File save karo â†’ GitHub upload           â•‘
-        â•šâ•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-        -->
         <img src="https://i.ibb.co/Z1b5LTBQ/quality-restoration-20260704193335394.png"
              alt="M. Huzair Alam"
              id="profile-photo"
@@ -394,9 +300,7 @@ footer{
           </div>
           <div class="ph-text">Your profile picture<br/> will appear here.</div>
         </div>
-
       </div>
-
       <div class="photo-badge">
         
         <div>
@@ -406,10 +310,7 @@ footer{
       </div>
     </div>
   </div>
-
 </section>
-
-<!-- ABOUT -->
 <section id="about">
   <div class="wrap">
     <div class="reveal">
@@ -435,14 +336,12 @@ footer{
           <div class="stat"><div class="stat-n">5+</div><div class="stat-l">Skills Mastered</div></div>
           <div class="stat"><div class="stat-n">100%</div><div class="stat-l">Commitment</div></div>
           <div class="stat"><div class="stat-n">24/7</div><div class="stat-l">Available Online</div></div>
-          <div class="stat"><div class="stat-n" style="filter:grayscale(1) brightness(3);">ðŸŒ</div><div class="stat-l">Remote Work</div></div>
+          <div class="stat"><div class="stat-n" style="filter:grayscale(1) brightness(3);">&#127760;</div><div class="stat-l">Remote Work</div></div>
         </div>
       </div>
     </div>
   </div>
 </section>
-
-<!-- SKILLS -->
 <section id="skills" class="sec-dark">
   <div class="wrap">
     <div class="reveal">
@@ -450,11 +349,9 @@ footer{
       <h2 class="sh">My <em>Skills</em></h2>
       <div class="rule"></div>
       <p style="font-size:.8rem;color:var(--muted);margin-bottom:28px;margin-top:-36px;">
-        Click on any skill to see details â†“
+        Click on any skill to see details &#8595;
       </p>
       <div class="skills-list">
-
-        <!-- 1. Digital Marketing -->
         <div class="sk-item" data-pct="90">
           <div class="sk-head" onclick="toggleSkill(this)">
             <div class="sk-logo"><img src="https://cdn.simpleicons.org/meta/0467DF" alt="Meta" style="width:100%;height:100%;object-fit:contain;display:block;padding:2px;"/></div>
@@ -466,8 +363,6 @@ footer{
             <p class="sk-desc">I plan and execute full-scale digital marketing strategies that drive brand awareness, lead generation, and business growth. From audience research to multi-channel campaign management data-first, results-focused.</p>
           </div>
         </div>
-
-        <!-- 2. Graphic Design -->
         <div class="sk-item" data-pct="82">
           <div class="sk-head" onclick="toggleSkill(this)">
             <div class="sk-logo"><svg viewBox="0 0 48 48" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;">
@@ -484,21 +379,17 @@ footer{
             <p class="sk-desc">Professional brand identities, logos, social media graphics, banners and marketing creatives. I design visuals that are not just beautiful but strategically effective and on-brand.</p>
           </div>
         </div>
-
-        <!-- 3. Shopify -->
         <div class="sk-item" data-pct="80">
           <div class="sk-head" onclick="toggleSkill(this)">
             <div class="sk-logo"><img src="https://cdn.simpleicons.org/shopify/96BF48" alt="Shopify" style="width:100%;height:100%;object-fit:contain;display:block;padding:2px;"/></div>
             <span class="sk-label">Shopify Store Development</span>
-            <svg class="sk-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            <svg class="sk-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6-6"/></svg>
           </div>
           <div class="sk-body">
             <div class="sk-bar-bg"><div class="sk-bar-fill"></div></div>
             <p class="sk-desc">I build professional, conversion-optimized Shopify stores from scratch theme setup and customization, product configuration, payment gateway integration, and everything needed for a fully operational online store.</p>
           </div>
         </div>
-
-        <!-- 4. Google Ads -->
         <div class="sk-item" data-pct="88">
           <div class="sk-head" onclick="toggleSkill(this)">
             <div class="sk-logo"><img src="https://cdn.simpleicons.org/googleads/4285F4" alt="Google Ads" style="width:100%;height:100%;object-fit:contain;display:block;padding:2px;"/></div>
@@ -510,8 +401,6 @@ footer{
             <p class="sk-desc">I set up and manage Search, Display, and Shopping campaigns built for maximum ROI keyword research, ad copywriting, bid optimization, and conversion tracking to get the most from your ad budget.</p>
           </div>
         </div>
-
-        <!-- 5. SEO -->
         <div class="sk-item" data-pct="85">
           <div class="sk-head" onclick="toggleSkill(this)">
             <div class="sk-logo"><img src="https://cdn.simpleicons.org/semrush/FF642B" alt="SEO" style="width:100%;height:100%;object-fit:contain;display:block;padding:2px;"/></div>
@@ -523,13 +412,10 @@ footer{
             <p class="sk-desc">Complete SEO services technical audits, keyword strategy, on-page optimization, content planning, and link building all aimed at ranking your website on the first page of Google organically.</p>
           </div>
         </div>
-
       </div>
     </div>
   </div>
 </section>
-
-<!-- SERVICES -->
 <section id="services">
   <div class="wrap">
     <div class="reveal">
@@ -537,7 +423,6 @@ footer{
       <h2 class="sh">My <em>Services</em></h2>
       <div class="rule"></div>
       <div class="sv-grid">
-
         <div class="sv">
           <div class="sv-line"></div>
           <div class="sv-num">01</div>
@@ -545,7 +430,6 @@ footer{
           <div class="sv-title">Digital Marketing</div>
           <div class="sv-desc">Full-scale digital marketing strategies audience research, multi-channel campaigns, and data-driven decisions that grow your brand and revenue online.</div>
         </div>
-
         <div class="sv">
           <div class="sv-line"></div>
           <div class="sv-num">02</div>
@@ -555,10 +439,9 @@ footer{
   <path d="M29.5 11 L39 37 H32 L29.5 30 Z" fill="white"/>
   <path d="M24 19.5 L28 30 H20 Z" fill="white"/>
 </svg></div>
-          <div class="sv-title">Brand & Graphic Design</div>
+          <div class="sv-title">Brand &amp; Graphic Design</div>
           <div class="sv-desc">Logos, brand kits, social media creatives and marketing materials professional visuals that communicate your brand's identity clearly and powerfully.</div>
         </div>
-
         <div class="sv">
           <div class="sv-line"></div>
           <div class="sv-num">03</div>
@@ -566,15 +449,13 @@ footer{
           <div class="sv-title">Shopify Store Setup</div>
           <div class="sv-desc">Professional Shopify stores built from scratch theme customization, product setup, payment integration, fully ready to start selling online.</div>
         </div>
-
         <div class="sv">
           <div class="sv-line"></div>
           <div class="sv-num">04</div>
           <div class="sv-icon"><img src="https://cdn.simpleicons.org/googleads/4285F4" alt="Google Ads" style="width:100%;height:100%;object-fit:contain;display:block;padding:2px;"/></div>
           <div class="sv-title">Google Ads Management</div>
-          <div class="sv-desc">Targeted Search, Display & Shopping campaigns built for maximum ROI low cost-per-click and high-quality conversions that grow your business.</div>
+          <div class="sv-desc">Targeted Search, Display &amp; Shopping campaigns built for maximum ROI low cost-per-click and high-quality conversions that grow your business.</div>
         </div>
-
         <div class="sv">
           <div class="sv-line"></div>
           <div class="sv-num">05</div>
@@ -582,7 +463,6 @@ footer{
           <div class="sv-title">SEO Optimization</div>
           <div class="sv-desc">Technical audit, keyword research, on-page optimization and link building get your website ranking on the first page of Google and drive consistent organic traffic.</div>
         </div>
-
         <div class="sv">
           <div class="sv-line"></div>
           <div class="sv-num">06</div>
@@ -590,13 +470,10 @@ footer{
           <div class="sv-title">Social Media Marketing</div>
           <div class="sv-desc">Strategic campaigns on Facebook, Instagram and LinkedIn to grow your audience, build brand authority, and generate consistent qualified leads.</div>
         </div>
-
       </div>
     </div>
   </div>
 </section>
-
-<!-- CONTACT -->
 <section id="contact" class="sec-dark">
   <div class="wrap">
     <div class="reveal" style="text-align:center;">
@@ -609,69 +486,55 @@ footer{
           Whether you're a startup, small business, or growing brand reach out and let's build something great together.
         </p>
         <div class="ct-grid">
-
           <!-- INSTAGRAM: apna handle yahan -->
           <a href="https://www.instagram.com/m.huzair.alam?igsh=MWtua3A1cnl2Ym00Zw==" class="ct-link" target="_blank">
             <img class="ct-icon" src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram"/>
             Instagram
           </a>
-
           <!-- FACEBOOK: apna handle yahan -->
           <a href="https://www.facebook.com/share/1BmwSPYfAn/" class="ct-link" target="_blank">
             <img class="ct-icon" src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook"/>
             Facebook
           </a>
-
           
           <a href="https://tiktok.com/@m.huzair.alam" class="ct-link" target="_blank">
             <img class="ct-icon" src="https://cdn.simpleicons.org/tiktok/000000" alt="TikTok"/>
             TikTok
           </a>
-
           <!-- X (TWITTER): apna X handle yahan daalein -->
           <a href="https://x.com/YOUR_X_HANDLE" class="ct-link" target="_blank">
             <img class="ct-icon" src="https://cdn.simpleicons.org/x/FFFFFF" alt="X"/>
             X (Twitter)
           </a>
-
           <!-- LINKEDIN: apna LinkedIn username yahan daalein -->
           <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME" class="ct-link" target="_blank">
-            <img class="ct-icon" src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn"/>
+            <svg class="ct-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#0A66C2" width="16" height="16"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
             LinkedIn
           </a>
-
           <!-- PHONE/WHATSAPP: Apna number yahan daalein -->
           <a href="https://wa.me/923468316184" class="ct-link" target="_blank">
             <img class="ct-icon" src="https://cdn.simpleicons.org/whatsapp/25D366" alt="WhatsApp"/>
             WhatsApp
           </a>
-
           <a href="mailto:mhuzairalam@gmail.com" class="ct-link">
             <img class="ct-icon" src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email"/>
             mhuzairalam@gmail.com
           </a>
-
         </div>
       </div>
     </div>
   </div>
 </section>
-
-<!-- FOOTER -->
 <footer>
-  <span>Â© 2025 M. Huzair Alam Â· All rights reserved</span>
-  <span>Digital Marketing Expert Â· Pakistan</span>
+  <span>&#169; 2025 M. Huzair Alam &#183; All rights reserved</span>
+  <span>Digital Marketing Expert &#183; Pakistan</span>
 </footer>
-
 <script>
-// Scroll reveal
 const io = new IntersectionObserver(
   e => e.forEach(x => { if(x.isIntersecting) x.target.classList.add('in'); }),
   { threshold: 0.09 }
 );
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-// Skill accordion
 function toggleSkill(header) {
   const item = header.parentElement;
   const isOpen = item.classList.contains('open');
